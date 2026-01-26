@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ghidra__instances_list",
+      "mcp__ghidra__instances_use",
+      "mcp__ghidra__functions_list",
+      "mcp__ghidra__functions_decompile",
+      "mcp__ghidra__data_list_strings",
+      "mcp__ghidra__xrefs_list",
+      "mcp__ghidra__functions_get",
+      "mcp__ghidra__memory_read",
+      "mcp__ghidra__analysis_run",
+      "mcp__ghidra__data_list",
+      "mcp__ghidra__functions_disassemble",
+      "mcp__ghidra__analysis_get_callgraph",
+      "mcp__ghidra__structs_get",
+      "mcp__ghidra__data_rename",
+      "mcp__ghidra__structs_add_field",
+      "mcp__ghidra__structs_list",
+      "mcp__ghidra__functions_rename"
+    ],
+    "additionalDirectories": [
+      "c:\\projects\\sims-llm"
+    ]
+  }
+}

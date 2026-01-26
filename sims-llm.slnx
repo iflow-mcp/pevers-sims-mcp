@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="Win32" />
+  </Configurations>
+  <Project Path="sims-llm.vcxproj" Id="0cbd6575-0fae-43bb-a3cf-788ce9b158df" />
+  <Project Path="sims-hook.vcxproj" Id="A7C9F1E2-4B3D-4E5F-9A8B-1C2D3E4F5A6B" />
+  <Project Path="sims-injector.vcxproj" Id="B8D0F2E3-5C4E-5F6A-0B9C-2D3E4F5A6B7C" />
+</Solution>
