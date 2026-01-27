@@ -6,7 +6,7 @@ This is a Model Context Protocol (MCP) server for the game the Sims 1 Legacy. It
 
 *WIP*: I'm working on extending the MCP server to also support sending actions to your Sims household.
 
-I wrote a blogpost about how to speedrun reverse engineering Sims 1 with GhydraMCP p[here](https://peterevers.nl/posts/2026/01/sims-mcp/) .
+I wrote a blogpost about how to speedrun reverse engineering Sims 1 with GhydraMCP [here](https://peterevers.nl/posts/2026/01/sims-mcp/) .
 
 ## Supported MCP Functions
 
