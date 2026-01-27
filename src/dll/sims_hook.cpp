@@ -130,9 +130,8 @@ static ReadPersonsResult ReadPersonsFromMemory(PersonData* outPersons, size_t ma
 
             uintptr_t memberAddr = reinterpret_cast<uintptr_t>(member);
 
-            // Filter by selected flag (bit 1 of flags at 0x114)
-            uint32_t flags_114 = *reinterpret_cast<uint32_t*>(memberAddr + 0x114);
-            if (((flags_114 >> 1) & 1) == 0) continue;
+            // Note: bit 1 of flags at 0x114 indicates selected sim, but we want all household members
+            // uint32_t flags_114 = *reinterpret_cast<uint32_t*>(memberAddr + 0x114);
 
             PersonData* data = &outPersons[validCount];
             data->id = 0;

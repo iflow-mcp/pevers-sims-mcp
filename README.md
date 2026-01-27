@@ -1,5 +1,7 @@
 # sims-mcp
 
+![sims-mcp](screenshots/mcp.png)
+
 This is a Model Context Protocol (MCP) server for the game the Sims 1 Legacy. It allows you to retrieve important information about your household so that you can directly ask AI for in-game advice.
 
 *WIP*: I'm working on extending the MCP server to also support sending actions to your Sims household.
@@ -42,27 +44,3 @@ You can now build the MSVC project and copy the DLL and executable `sims_injecto
 ```
 
 Restart the client so that the changes can take effect.
-
-```
-RenderLotWorld
-├── BeginProfilingMarker("UW::Static")
-├── RenderLotFloorTilesWithDirtyRegions (static floor tiles)
-├── BeginProfilingMarker("UW::ClearComposition")
-│   ├── IsRenderingEnabled
-│   └── IsCompositionEnabled
-├── RenderTerrainDecorations
-├── GetFloatingInfoPanelBounds (if info panel enabled)
-│   └── DrawDebugRectangle (selection highlight)
-├── BeginProfilingMarker("UW::RenderPeople")
-│   └── RenderPeopleList
-│       └── RenderPerson (for each sim)
-├── BeginProfilingMarker("UW::Dynamic")
-│   └── RenderDynamicObjects (furniture, items)
-├── GetCursorSelectionData
-│   ├── AddCursorHighlightArea
-│   └── RenderCursorHighlights
-├── EnableRenderingState
-├── RenderCursorIfActive
-│   └── RenderCursor
-└── DisableRenderingState
-```
