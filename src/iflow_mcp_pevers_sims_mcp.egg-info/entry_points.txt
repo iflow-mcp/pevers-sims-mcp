@@ -1,0 +1,2 @@
+[console_scripts]
+sims-mcp = iflow_mcp_pevers_sims_mcp:main

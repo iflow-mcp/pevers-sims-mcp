@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_pevers-sims-mcp"
+version = "0.1.0"
+description = "MCP Bridge for The Sims 1 Legacy - Translates stdio to HTTP for game interaction"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+sims-mcp = "iflow_mcp_pevers_sims_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/pevers/sims-mcp"
+Repository = "https://github.com/iflow-mcp/pevers-sims-mcp"
